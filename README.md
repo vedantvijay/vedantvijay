@@ -26,31 +26,8 @@
 
 > Product-minded developer turning ambitious ideas into working software — from local RAG systems and AI agents to sustainability apps and full-stack products.
 
-<table>
-<tr>
-<td width="33%" valign="top">
 
-### Building
 
-AI-native tools, full-stack products, and interfaces that are useful beyond the demo.
-
-</td>
-<td width="33%" valign="top">
-
-### Exploring
-
-Local LLMs, retrieval-augmented generation, agent workflows, and developer tooling.
-
-</td>
-<td width="33%" valign="top">
-
-### Working style
-
-Curious by default. Opinionated about clarity. Focused on shipping.
-
-</td>
-</tr>
-</table>
 
 ## Selected work
 
@@ -103,11 +80,7 @@ A safety-monitoring application with interactive maps, heatmaps, community chat,
   <img src="https://skillicons.dev/icons?i=ts,js,python,swift,java,cpp,react,nodejs,vite,docker,firebase,mongodb,git&perline=13" alt="TypeScript, JavaScript, Python, Swift, Java, C++, React, Node.js, Vite, Docker, Firebase, MongoDB, and Git" />
 </p>
 
-## Right now
 
-- Building practical AI-enabled products and polished web experiences
-- Learning more about local inference, RAG architecture, and agentic systems
-- Keeping my algorithm practice organized in [NeetCode submissions](https://github.com/vedantvijay/neetcode-submissions)
 
 ## Find me online
 
